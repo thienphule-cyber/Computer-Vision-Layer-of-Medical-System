@@ -1,0 +1,26 @@
+# requirements.txt
+# Computer Vision Layer - Python dependencies
+
+# Camera capture and image processing
+opencv-python>=4.9.0
+
+# Face detection (MediaPipe Face Detection)
+mediapipe>=0.10.9
+
+# Numerical computing (signal buffer, FFT input arrays)
+numpy>=1.26.0
+
+# Signal processing (detrend, bandpass filter, filtfilt)
+scipy>=1.12.0
+
+# MQTT communication (publishes to the local Mosquitto broker on localhost)
+paho-mqtt>=1.6.1
+
+# Testing framework
+pytest>=7.4.0
+# Serial communication
+pyserial>=3.5
+
+#Offline voice recognition
+vosk>=0.3.38
+sounddevice>=0.5.0

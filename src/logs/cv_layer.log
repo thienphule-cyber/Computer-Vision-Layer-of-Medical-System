@@ -1,0 +1,1494 @@
+2026-07-03 20:16:41 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-03 20:16:41 [INFO] __main__: ============================================================
+2026-07-03 20:16:41 [INFO] __main__: Starting Computer Vision Layer
+2026-07-03 20:16:41 [INFO] __main__: ============================================================
+2026-07-03 20:16:41 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-03 20:16:41 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 1/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:16:43 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 2/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:16:45 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 3/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:21:37 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-03 20:21:37 [INFO] __main__: ============================================================
+2026-07-03 20:21:37 [INFO] __main__: Starting Computer Vision Layer
+2026-07-03 20:21:37 [INFO] __main__: ============================================================
+2026-07-03 20:21:37 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-03 20:21:37 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 1/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:21:39 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 2/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:21:41 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 3/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:21:43 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 4/5: [Errno 2] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 2] No such file or directory: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:26:37 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-03 20:26:37 [INFO] __main__: ============================================================
+2026-07-03 20:26:37 [INFO] __main__: Starting Computer Vision Layer
+2026-07-03 20:26:37 [INFO] __main__: ============================================================
+2026-07-03 20:26:37 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-03 20:26:37 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 1/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:26:39 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 2/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:26:41 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 3/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:26:43 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 4/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:26:45 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 5/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-03 20:26:47 [ERROR] __main__: Serial connection error, shutting down: Could not open serial port /dev/cu.usbmodemB43A45B4E0302 after 5 attempts.
+2026-07-03 20:26:47 [INFO] __main__: Cleaning up resources...
+2026-07-03 20:26:47 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-03 20:26:47 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-03 20:30:17 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-03 20:30:17 [INFO] __main__: ============================================================
+2026-07-03 20:30:17 [INFO] __main__: Starting Computer Vision Layer
+2026-07-03 20:30:17 [INFO] __main__: ============================================================
+2026-07-03 20:30:17 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-03 20:30:19 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-03 20:30:19 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-03 20:30:55 [INFO] serial_comm.serial_listener: Authorization signal received. Activating Computer Vision Layer.
+2026-07-03 20:30:55 [INFO] serial_comm.serial_listener: Serial port closed.
+2026-07-03 20:30:55 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-03 20:30:55 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-03 20:30:56 [INFO] utils.camera: Opening camera (index=0)...
+2026-07-03 20:30:58 [INFO] utils.camera: Camera opened successfully on attempt 1 (requested 640x480 @ 30fps).
+2026-07-03 20:30:58 [INFO] utils.camera: Camera released.
+2026-07-03 20:30:58 [ERROR] __main__: Unexpected error in main loop: module 'mediapipe' has no attribute 'solutions'
+Traceback (most recent call last):
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/main.py", line 55, in run
+    with Camera() as cam, FaceDetector() as detector:
+                          ~~~~~~~~~~~~^^
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/face/face_detector.py", line 31, in __init__
+    self._mp_face_detection = mp.solutions.face_detection
+                              ^^^^^^^^^^^^
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+2026-07-03 20:30:58 [INFO] __main__: Cleaning up resources...
+2026-07-03 20:30:58 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-03 20:30:58 [INFO] mqtt.mqtt_publisher: MQTT disconnected cleanly.
+2026-07-03 20:30:58 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-03 20:39:45 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-03 20:39:45 [INFO] __main__: ============================================================
+2026-07-03 20:39:45 [INFO] __main__: Starting Computer Vision Layer
+2026-07-03 20:39:45 [INFO] __main__: ============================================================
+2026-07-03 20:39:45 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-03 20:39:47 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-03 20:39:47 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-03 20:40:23 [INFO] serial_comm.serial_listener: Serial port closed.
+2026-07-03 20:40:23 [ERROR] __main__: Unexpected error in main loop: [Errno 6] Device not configured
+Traceback (most recent call last):
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/main.py", line 46, in run
+    authorized = serial_listener.wait_for_authorization(should_abort=lambda: _shutdown_requested)
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/serial_comm/serial_listener.py", line 58, in wait_for_authorization
+    if self._connection.in_waiting > 0:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/venv/lib/python3.13/site-packages/serial/serialposix.py", line 549, in in_waiting
+    s = fcntl.ioctl(self.fd, TIOCINQ, TIOCM_zero_str)
+OSError: [Errno 6] Device not configured
+2026-07-03 20:40:23 [INFO] __main__: Cleaning up resources...
+2026-07-03 20:40:23 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-03 20:40:23 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-03 20:42:35 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-03 20:42:35 [INFO] __main__: ============================================================
+2026-07-03 20:42:35 [INFO] __main__: Starting Computer Vision Layer
+2026-07-03 20:42:35 [INFO] __main__: ============================================================
+2026-07-03 20:42:35 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-03 20:42:37 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-03 20:42:37 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-03 20:43:30 [INFO] serial_comm.serial_listener: Serial port closed.
+2026-07-03 20:43:30 [ERROR] __main__: Unexpected error in main loop: [Errno 6] Device not configured
+Traceback (most recent call last):
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/main.py", line 46, in run
+    authorized = serial_listener.wait_for_authorization(should_abort=lambda: _shutdown_requested)
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/serial_comm/serial_listener.py", line 58, in wait_for_authorization
+    if self._connection.in_waiting > 0:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/venv/lib/python3.13/site-packages/serial/serialposix.py", line 549, in in_waiting
+    s = fcntl.ioctl(self.fd, TIOCINQ, TIOCM_zero_str)
+OSError: [Errno 6] Device not configured
+2026-07-03 20:43:30 [INFO] __main__: Cleaning up resources...
+2026-07-03 20:43:30 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-03 20:43:30 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-04 20:28:39 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 20:28:39 [INFO] __main__: ============================================================
+2026-07-04 20:28:39 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 20:28:39 [INFO] __main__: ============================================================
+2026-07-04 20:28:39 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 20:28:39 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 20:28:40 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 20:28:42 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-04 20:28:42 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-04 20:28:47 [INFO] serial_comm.serial_listener: Authorization signal received. Activating Computer Vision Layer.
+2026-07-04 20:28:47 [INFO] __main__: Monitoring session started.
+2026-07-04 20:28:47 [INFO] utils.camera: Opening camera (index=0)...
+2026-07-04 20:28:49 [INFO] utils.camera: Camera opened successfully on attempt 1 (requested 640x480 @ 30fps).
+2026-07-04 20:28:52 [INFO] face.face_detector: FaceDetector initialized (Tasks API, model=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/../models/blaze_face_short_range.tflite, min_confidence=0.6)
+2026-07-04 20:28:58 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 82.5 BPM (quality=0.24)
+2026-07-04 20:29:00 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 83.2 BPM (quality=0.20)
+2026-07-04 20:29:02 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 83.7 BPM (quality=0.16)
+2026-07-04 20:29:04 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 72.0 BPM (quality=0.16)
+2026-07-04 20:29:06 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 59.4 BPM (quality=0.16)
+2026-07-04 20:29:09 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.5 BPM (quality=0.13)
+2026-07-04 20:29:11 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.6 BPM (quality=0.18)
+2026-07-04 20:29:13 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 56.7 BPM (quality=0.12)
+2026-07-04 20:29:15 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.3 BPM (quality=0.16)
+2026-07-04 20:29:17 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 56.8 BPM (quality=0.16)
+2026-07-04 20:29:19 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.8 BPM (quality=0.15)
+2026-07-04 20:29:21 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 66.1 BPM (quality=0.11)
+2026-07-04 20:29:23 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 73.9 BPM (quality=0.18)
+2026-07-04 20:29:25 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 89.4 BPM (quality=0.12)
+2026-07-04 20:29:27 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 75.5 BPM (quality=0.18)
+2026-07-04 20:29:29 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 61.6 BPM (quality=0.21)
+2026-07-04 20:29:31 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.21)
+2026-07-04 20:29:33 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.20)
+2026-07-04 20:29:35 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.16)
+2026-07-04 20:29:37 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.9 BPM (quality=0.22)
+2026-07-04 20:29:39 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.9 BPM (quality=0.22)
+2026-07-04 20:29:41 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.9 BPM (quality=0.23)
+2026-07-04 20:29:43 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.3 BPM (quality=0.20)
+2026-07-04 20:29:45 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.3 BPM (quality=0.13)
+2026-07-04 20:29:47 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.3 BPM (quality=0.26)
+2026-07-04 20:29:49 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.4 BPM (quality=0.17)
+2026-07-04 20:29:51 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.6 BPM (quality=0.13)
+2026-07-04 20:29:53 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.2 BPM (quality=0.12)
+2026-07-04 20:29:55 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 72.3 BPM (quality=0.12)
+2026-07-04 20:29:57 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.3 BPM (quality=0.14)
+2026-07-04 20:29:59 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.3 BPM (quality=0.16)
+2026-07-04 20:30:01 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 70.8 BPM (quality=0.17)
+2026-07-04 20:30:03 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 72.8 BPM (quality=0.14)
+2026-07-04 20:30:05 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 65.7 BPM (quality=0.13)
+2026-07-04 20:30:07 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 73.9 BPM (quality=0.11)
+2026-07-04 20:30:10 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.4 BPM (quality=0.13)
+2026-07-04 20:30:12 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 74.0 BPM (quality=0.15)
+2026-07-04 20:30:14 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 63.2 BPM (quality=0.22)
+2026-07-04 20:30:16 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 64.7 BPM (quality=0.16)
+2026-07-04 20:30:18 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.6 BPM (quality=0.16)
+2026-07-04 20:30:20 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.4 BPM (quality=0.18)
+2026-07-04 20:30:22 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.8 BPM (quality=0.13)
+2026-07-04 20:30:24 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.9 BPM (quality=0.16)
+2026-07-04 20:30:26 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.4 BPM (quality=0.17)
+2026-07-04 20:30:28 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.9 BPM (quality=0.18)
+2026-07-04 20:30:30 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.9 BPM (quality=0.20)
+2026-07-04 20:30:32 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 57.0 BPM (quality=0.14)
+2026-07-04 20:30:34 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.6 BPM (quality=0.12)
+2026-07-04 20:30:36 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.1 BPM (quality=0.17)
+2026-07-04 20:30:38 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.6 BPM (quality=0.30)
+2026-07-04 20:30:40 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 57.0 BPM (quality=0.28)
+2026-07-04 20:30:42 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 57.0 BPM (quality=0.19)
+2026-07-04 20:30:44 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 61.6 BPM (quality=0.15)
+2026-07-04 20:30:46 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 66.3 BPM (quality=0.11)
+2026-07-04 20:30:50 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 66.3 BPM (quality=0.12)
+2026-07-04 20:30:52 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 63.2 BPM (quality=0.13)
+2026-07-04 20:30:53 [WARNING] face.face_detector: No face detected for 15 consecutive frames.
+2026-07-04 20:30:53 [INFO] __main__: Face lost. Clearing signal buffer and smoothing history.
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:56 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:57 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:58 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [WARNING] face.face_detector: No face detected for 15 consecutive frames.
+2026-07-04 20:30:59 [INFO] __main__: Face lost. Clearing signal buffer and smoothing history.
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:30:59 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:00 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:01 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:02 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:03 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:04 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:05 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:06 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:07 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.7 BPM (quality=0.53)
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:08 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:09 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.4 BPM (quality=0.40)
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:10 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:11 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:11 [ERROR] serial_comm.serial_listener: Error reading from serial port (device may have disconnected): [Errno 6] Device not configured
+2026-07-04 20:31:11 [INFO] face.face_detector: FaceDetector closed.
+2026-07-04 20:31:11 [INFO] utils.camera: Camera released.
+2026-07-04 20:31:11 [INFO] __main__: Monitoring session stopped. Returning to wait for next authorization.
+2026-07-04 20:31:11 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-04 20:31:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:31:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:18 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:19 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:20 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:21 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:22 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:23 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:24 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:25 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:34 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:35 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:36 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:37 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:38 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:39 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:40 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:41 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:42 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:43 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:44 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:45 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:46 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:47 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:48 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:49 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:50 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:51 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:52 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:53 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:54 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:55 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:56 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:57 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:58 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:32:59 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:00 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:01 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:02 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:03 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:04 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:33:09 [INFO] __main__: Shutdown signal received. Stopping Computer Vision Layer...
+2026-07-04 20:33:09 [INFO] serial_comm.serial_listener: Wait for authorization aborted.
+2026-07-04 20:33:09 [INFO] serial_comm.serial_listener: Serial port closed.
+2026-07-04 20:33:09 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-04 20:33:09 [INFO] mqtt.mqtt_publisher: MQTT disconnected cleanly.
+2026-07-04 20:33:09 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-04 20:37:17 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 20:37:17 [INFO] __main__: ============================================================
+2026-07-04 20:37:17 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 20:37:17 [INFO] __main__: ============================================================
+2026-07-04 20:37:17 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 20:37:17 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 20:37:18 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 20:37:20 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-04 20:37:20 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-04 20:38:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:38:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:39:47 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 20:39:47 [INFO] __main__: ============================================================
+2026-07-04 20:39:47 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 20:39:47 [INFO] __main__: ============================================================
+2026-07-04 20:39:47 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 20:39:47 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 20:39:48 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 20:39:50 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-04 20:39:50 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-04 20:40:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:26 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:27 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:28 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:29 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:30 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:31 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:32 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 20:40:33 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:56:24 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 21:56:24 [INFO] __main__: ============================================================
+2026-07-04 21:56:24 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 21:56:24 [INFO] __main__: ============================================================
+2026-07-04 21:56:24 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 21:56:24 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 21:56:25 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 21:56:27 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-04 21:56:27 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-04 21:59:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:05 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:06 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:07 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:08 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 21:59:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:33:56 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 22:33:56 [INFO] __main__: ============================================================
+2026-07-04 22:33:56 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 22:33:56 [INFO] __main__: ============================================================
+2026-07-04 22:33:56 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 22:33:56 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 22:33:57 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 22:33:57 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 1/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:33:59 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 2/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:01 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 3/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:03 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 4/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:05 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 5/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:07 [ERROR] __main__: Serial connection error, shutting down: Could not open serial port /dev/cu.usbmodemB43A45B4E0302 after 5 attempts.
+2026-07-04 22:34:07 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-04 22:34:07 [INFO] mqtt.mqtt_publisher: MQTT disconnected cleanly.
+2026-07-04 22:34:07 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-04 22:34:24 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 22:34:24 [INFO] __main__: ============================================================
+2026-07-04 22:34:24 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 22:34:24 [INFO] __main__: ============================================================
+2026-07-04 22:34:24 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 22:34:24 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 22:34:25 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 22:34:25 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 1/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:27 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 2/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:29 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 3/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:31 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 4/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:33 [WARNING] serial_comm.serial_listener: Failed to open serial port on attempt 5/5: [Errno 16] could not open port /dev/cu.usbmodemB43A45B4E0302: [Errno 16] Resource busy: '/dev/cu.usbmodemB43A45B4E0302'. Retrying in 2.0s...
+2026-07-04 22:34:35 [ERROR] __main__: Serial connection error, shutting down: Could not open serial port /dev/cu.usbmodemB43A45B4E0302 after 5 attempts.
+2026-07-04 22:34:35 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-04 22:34:35 [INFO] mqtt.mqtt_publisher: MQTT disconnected cleanly.
+2026-07-04 22:34:35 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-04 22:37:16 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 22:37:16 [INFO] __main__: ============================================================
+2026-07-04 22:37:16 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 22:37:16 [INFO] __main__: ============================================================
+2026-07-04 22:37:16 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 22:37:16 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 22:37:17 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 22:37:19 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-04 22:37:19 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-04 22:39:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:09 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:10 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:11 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:12 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:13 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:14 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:15 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:16 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:39:17 [ERROR] serial_comm.serial_listener: Error reading from serial port: [Errno 6] Device not configured
+2026-07-04 22:42:54 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-04 22:42:54 [INFO] __main__: ============================================================
+2026-07-04 22:42:54 [INFO] __main__: Starting Computer Vision Layer (Serial-gated, multi-session)
+2026-07-04 22:42:54 [INFO] __main__: ============================================================
+2026-07-04 22:42:54 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-04 22:42:54 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-04 22:42:55 [INFO] serial_comm.serial_listener: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-04 22:42:57 [INFO] serial_comm.serial_listener: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-04 22:42:57 [INFO] serial_comm.serial_listener: Waiting for authorization signal ('AUTH_OK') from Arduino...
+2026-07-05 20:21:48 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-05 20:21:48 [INFO] __main__: ============================================================
+2026-07-05 20:21:48 [INFO] __main__: Starting Computer Vision Layer (Voice-Controlled)
+2026-07-05 20:21:48 [INFO] __main__: ============================================================
+2026-07-05 20:21:48 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-05 20:21:48 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-05 20:21:49 [INFO] serial_comm.serial_sender: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-05 20:21:51 [INFO] serial_comm.serial_sender: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-05 20:21:51 [INFO] voice.voice_recognizer: VoiceRecognizer initialized with model at /Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/../models/vosk-model-small-en-us-0.15
+2026-07-05 20:21:53 [INFO] voice.voice_recognizer: Microphone stream started.
+2026-07-05 20:21:53 [INFO] __main__: Running startup self-check...
+2026-07-05 20:21:53 [INFO] utils.camera: Opening camera (index=0)...
+2026-07-05 20:21:54 [INFO] utils.camera: Camera opened successfully on attempt 1 (requested 640x480 @ 30fps).
+2026-07-05 20:21:54 [INFO] utils.camera: Camera released.
+2026-07-05 20:21:54 [INFO] __main__: Camera check: OK
+2026-07-05 20:21:54 [INFO] __main__: MQTT check: OK
+2026-07-05 20:21:54 [INFO] __main__: Serial check: OK
+2026-07-05 20:21:54 [INFO] __main__: All startup checks passed. System Ready.
+2026-07-05 20:21:54 [INFO] voice.voice_recognizer: Listening for voice commands ('start monitoring' / 'stop monitoring')...
+2026-07-05 20:22:09 [INFO] voice.voice_recognizer: Start command recognized: 'he starts monetary'
+2026-07-05 20:22:09 [INFO] serial_comm.serial_sender: Sent command to Arduino: START_MONITORING
+2026-07-05 20:22:09 [INFO] __main__: Monitoring session started.
+2026-07-05 20:22:09 [INFO] utils.camera: Opening camera (index=0)...
+2026-07-05 20:22:10 [INFO] utils.camera: Camera opened successfully on attempt 1 (requested 640x480 @ 30fps).
+2026-07-05 20:22:10 [INFO] face.face_detector: FaceDetector initialized (Tasks API, model=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/../models/blaze_face_short_range.tflite, min_confidence=0.6)
+2026-07-05 20:22:17 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 54.8 BPM (quality=0.21)
+2026-07-05 20:22:19 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 55.4 BPM (quality=0.15)
+2026-07-05 20:22:22 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 55.7 BPM (quality=0.15)
+2026-07-05 20:22:24 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 56.4 BPM (quality=0.15)
+2026-07-05 20:22:26 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 56.2 BPM (quality=0.14)
+2026-07-05 20:22:28 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 57.3 BPM (quality=0.16)
+2026-07-05 20:22:30 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.2 BPM (quality=0.16)
+2026-07-05 20:22:32 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 66.0 BPM (quality=0.11)
+2026-07-05 20:22:38 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 63.0 BPM (quality=0.12)
+2026-07-05 20:22:40 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.1 BPM (quality=0.35)
+2026-07-05 20:22:42 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.8 BPM (quality=0.21)
+2026-07-05 20:22:44 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.4 BPM (quality=0.18)
+2026-07-05 20:22:46 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.9 BPM (quality=0.19)
+2026-07-05 20:22:48 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 61.6 BPM (quality=0.13)
+2026-07-05 20:22:50 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.1 BPM (quality=0.13)
+2026-07-05 20:22:52 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.5 BPM (quality=0.17)
+2026-07-05 20:22:55 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.8 BPM (quality=0.19)
+2026-07-05 20:22:57 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 61.7 BPM (quality=0.24)
+2026-07-05 20:22:59 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.0 BPM (quality=0.24)
+2026-07-05 20:23:03 [INFO] face.face_detector: FaceDetector closed.
+2026-07-05 20:23:04 [INFO] utils.camera: Camera released.
+2026-07-05 20:23:04 [ERROR] serial_comm.serial_sender: Failed to send command 'STOP_MONITORING': write failed: [Errno 6] Device not configured
+2026-07-05 20:23:04 [INFO] __main__: Monitoring session stopped. Returning to voice command listening.
+2026-07-05 20:23:04 [INFO] voice.voice_recognizer: Listening for voice commands ('start monitoring' / 'stop monitoring')...
+2026-07-05 20:23:05 [INFO] __main__: Shutdown signal received. Stopping Computer Vision Layer...
+2026-07-05 20:23:05 [INFO] voice.voice_recognizer: Microphone stream stopped.
+2026-07-05 20:23:05 [INFO] serial_comm.serial_sender: Serial port closed.
+2026-07-05 20:23:05 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-05 20:23:06 [INFO] mqtt.mqtt_publisher: MQTT disconnected cleanly.
+2026-07-05 20:23:06 [INFO] __main__: Computer Vision Layer stopped cleanly.
+2026-07-05 20:29:14 [INFO] utils.logger: Logging initialized. Level=INFO, File=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/logs/cv_layer.log
+2026-07-05 20:29:14 [INFO] __main__: ============================================================
+2026-07-05 20:29:14 [INFO] __main__: Starting Computer Vision Layer (Voice-Controlled)
+2026-07-05 20:29:14 [INFO] __main__: ============================================================
+2026-07-05 20:29:14 [INFO] mqtt.mqtt_publisher: Connecting to MQTT broker localhost:1883 ...
+2026-07-05 20:29:14 [INFO] mqtt.mqtt_publisher: MQTT Connected successfully.
+2026-07-05 20:29:15 [INFO] serial_comm.serial_sender: Opening serial port /dev/cu.usbmodemB43A45B4E0302 at 9600 baud...
+2026-07-05 20:29:17 [INFO] serial_comm.serial_sender: Serial port /dev/cu.usbmodemB43A45B4E0302 opened successfully on attempt 1.
+2026-07-05 20:29:18 [INFO] voice.voice_recognizer: VoiceRecognizer initialized with model at /Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/../models/vosk-model-small-en-us-0.15
+2026-07-05 20:29:18 [INFO] voice.voice_recognizer: Microphone stream started.
+2026-07-05 20:29:18 [INFO] __main__: Running startup self-check...
+2026-07-05 20:29:18 [INFO] utils.camera: Opening camera (index=0)...
+2026-07-05 20:29:19 [INFO] utils.camera: Camera opened successfully on attempt 1 (requested 640x480 @ 30fps).
+2026-07-05 20:29:19 [INFO] utils.camera: Camera released.
+2026-07-05 20:29:19 [INFO] __main__: Camera check: OK
+2026-07-05 20:29:19 [INFO] __main__: MQTT check: OK
+2026-07-05 20:29:19 [INFO] __main__: Serial check: OK
+2026-07-05 20:29:19 [INFO] __main__: All startup checks passed. System Ready.
+2026-07-05 20:29:19 [INFO] voice.voice_recognizer: Listening for voice commands ('start monitoring' / 'stop monitoring')...
+2026-07-05 20:29:29 [INFO] voice.voice_recognizer: Start command recognized: 'start'
+2026-07-05 20:29:29 [INFO] serial_comm.serial_sender: Sent command to Arduino: START_MONITORING
+2026-07-05 20:29:29 [INFO] __main__: Monitoring session started.
+2026-07-05 20:29:29 [INFO] utils.camera: Opening camera (index=0)...
+2026-07-05 20:29:30 [INFO] utils.camera: Camera opened successfully on attempt 1 (requested 640x480 @ 30fps).
+2026-07-05 20:29:30 [INFO] face.face_detector: FaceDetector initialized (Tasks API, model=/Users/lethienphu/Documents/Studying/Projects/Mechatronics Projects/Computer-Vision based Health Monitoring System/cv_layer/src/../models/blaze_face_short_range.tflite, min_confidence=0.6)
+2026-07-05 20:29:37 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.26)
+2026-07-05 20:29:39 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.7 BPM (quality=0.29)
+2026-07-05 20:29:42 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 48.9 BPM (quality=0.20)
+2026-07-05 20:29:44 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.9 BPM (quality=0.23)
+2026-07-05 20:29:46 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 63.8 BPM (quality=0.18)
+2026-07-05 20:29:48 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 76.0 BPM (quality=0.15)
+2026-07-05 20:29:50 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 87.8 BPM (quality=0.14)
+2026-07-05 20:29:52 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 87.8 BPM (quality=0.14)
+2026-07-05 20:29:54 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 73.9 BPM (quality=0.18)
+2026-07-05 20:29:56 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.1 BPM (quality=0.26)
+2026-07-05 20:29:58 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.43)
+2026-07-05 20:30:00 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.45)
+2026-07-05 20:30:02 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.43)
+2026-07-05 20:30:04 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.36)
+2026-07-05 20:30:06 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 46.2 BPM (quality=0.23)
+2026-07-05 20:30:08 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.8 BPM (quality=0.19)
+2026-07-05 20:30:10 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 55.5 BPM (quality=0.14)
+2026-07-05 20:30:12 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 61.7 BPM (quality=0.23)
+2026-07-05 20:30:14 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 66.3 BPM (quality=0.25)
+2026-07-05 20:30:16 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 64.8 BPM (quality=0.21)
+2026-07-05 20:30:18 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 61.8 BPM (quality=0.20)
+2026-07-05 20:30:20 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.7 BPM (quality=0.21)
+2026-07-05 20:30:22 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 54.0 BPM (quality=0.39)
+2026-07-05 20:30:24 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.5 BPM (quality=0.34)
+2026-07-05 20:30:26 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.9 BPM (quality=0.23)
+2026-07-05 20:30:28 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.4 BPM (quality=0.20)
+2026-07-05 20:30:30 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.9 BPM (quality=0.30)
+2026-07-05 20:30:32 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.0 BPM (quality=0.20)
+2026-07-05 20:30:34 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 48.4 BPM (quality=0.21)
+2026-07-05 20:30:36 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.4 BPM (quality=0.17)
+2026-07-05 20:30:38 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 51.4 BPM (quality=0.19)
+2026-07-05 20:30:40 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.3 BPM (quality=0.20)
+2026-07-05 20:30:42 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 50.8 BPM (quality=0.21)
+2026-07-05 20:30:44 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.8 BPM (quality=0.16)
+2026-07-05 20:30:46 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 52.0 BPM (quality=0.12)
+2026-07-05 20:30:48 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.9 BPM (quality=0.29)
+2026-07-05 20:30:50 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 48.0 BPM (quality=0.29)
+2026-07-05 20:30:52 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 51.2 BPM (quality=0.19)
+2026-07-05 20:30:54 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 51.7 BPM (quality=0.22)
+2026-07-05 20:30:56 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 65.7 BPM (quality=0.15)
+2026-07-05 20:30:58 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 73.5 BPM (quality=0.24)
+2026-07-05 20:31:01 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 83.0 BPM (quality=0.23)
+2026-07-05 20:31:03 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 76.6 BPM (quality=0.13)
+2026-07-05 20:31:05 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 72.7 BPM (quality=0.16)
+2026-07-05 20:31:07 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.7 BPM (quality=0.13)
+2026-07-05 20:31:09 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 67.8 BPM (quality=0.12)
+2026-07-05 20:31:11 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.4 BPM (quality=0.16)
+2026-07-05 20:31:13 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 70.9 BPM (quality=0.20)
+2026-07-05 20:31:15 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 72.4 BPM (quality=0.19)
+2026-07-05 20:31:17 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 69.3 BPM (quality=0.21)
+2026-07-05 20:31:19 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 64.7 BPM (quality=0.19)
+2026-07-05 20:31:21 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 58.5 BPM (quality=0.24)
+2026-07-05 20:31:23 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 53.9 BPM (quality=0.23)
+2026-07-05 20:31:25 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.3 BPM (quality=0.19)
+2026-07-05 20:31:27 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.8 BPM (quality=0.15)
+2026-07-05 20:31:29 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 47.8 BPM (quality=0.19)
+2026-07-05 20:31:31 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.3 BPM (quality=0.21)
+2026-07-05 20:31:33 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 49.3 BPM (quality=0.15)
+2026-07-05 20:31:35 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.1 BPM (quality=0.17)
+2026-07-05 20:31:37 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 63.2 BPM (quality=0.18)
+2026-07-05 20:31:39 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 67.8 BPM (quality=0.25)
+2026-07-05 20:31:41 [INFO] rppg.heart_rate_estimator: Heart rate estimated: 60.1 BPM (quality=0.20)
+2026-07-05 20:31:51 [INFO] face.face_detector: FaceDetector closed.
+2026-07-05 20:31:51 [INFO] utils.camera: Camera released.
+2026-07-05 20:31:51 [ERROR] serial_comm.serial_sender: Failed to send command 'STOP_MONITORING': write failed: [Errno 6] Device not configured
+2026-07-05 20:31:51 [INFO] __main__: Monitoring session stopped. Returning to voice command listening.
+2026-07-05 20:31:51 [INFO] voice.voice_recognizer: Listening for voice commands ('start monitoring' / 'stop monitoring')...
+2026-07-05 20:31:51 [INFO] voice.voice_recognizer: Stop command recognized: 'stop'
+2026-07-05 20:31:51 [INFO] voice.voice_recognizer: Listening for voice commands ('start monitoring' / 'stop monitoring')...
+2026-07-05 20:31:55 [INFO] __main__: Shutdown signal received. Stopping Computer Vision Layer...
+2026-07-05 20:31:56 [INFO] voice.voice_recognizer: Microphone stream stopped.
+2026-07-05 20:31:56 [INFO] serial_comm.serial_sender: Serial port closed.
+2026-07-05 20:31:56 [INFO] mqtt.mqtt_publisher: Stopping MQTT publisher...
+2026-07-05 20:31:56 [INFO] mqtt.mqtt_publisher: MQTT disconnected cleanly.
+2026-07-05 20:31:56 [INFO] __main__: Computer Vision Layer stopped cleanly.

@@ -1,0 +1,77 @@
+import os
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CAMERA_INDEX = 0
+CAMERA_WIDTH = 640
+CAMERA_HEIGHT = 480
+TARGET_FPS = 30
+
+CAMERA_MAX_RETRIES = 5
+CAMERA_RETRY_DELAY = 1.0
+
+FACE_MODEL_PATH = os.path.join(BASE_DIR, "..", "models", "blaze_face_short_range.tflite")
+FACE_DETECTION_MODEL_SELECTION = 0
+FACE_DETECTION_MIN_CONFIDENCE = 0.6
+
+FACE_LOST_FRAME_THRESHOLD = 15
+
+ROI_REGION = "forehead"
+
+ROI_FOREHEAD_TOP_RATIO = 0.05     # Skip a small margin from the very top edge
+ROI_FOREHEAD_HEIGHT_RATIO = 0.20  # Height of ROI as a fraction of face height
+ROI_FOREHEAD_WIDTH_RATIO = 0.50   # Width of ROI as a fraction of face width (centered)
+
+ROI_CHEEK_WIDTH_RATIO = 0.20
+ROI_CHEEK_HEIGHT_RATIO = 0.15
+
+SIGNAL_CHANNEL = "green"
+SIGNAL_BUFFER_SIZE = 300
+SIGNAL_MIN_FRAMES_FOR_ESTIMATE = 150   # ~5 seconds at 30 FPS
+
+HEART_RATE_MIN_HZ = 0.7     # 42 BPM
+HEART_RATE_MAX_HZ = 4.0     # 240 BPM
+
+# Butterworth bandpass filter order
+BANDPASS_FILTER_ORDER = 4
+
+ESTIMATION_INTERVAL = 2
+MIN_SIGNAL_QUALITY_RATIO = 0.1
+ESTIMATE_SMOOTHING_WINDOW = 3
+
+MQTT_BROKER = "localhost"
+MQTT_PORT = 1883
+MQTT_KEEPALIVE = 60
+MQTT_RECONNECT_DELAY = 5
+
+MQTT_TOPIC_PUBLISH = "vitals/raw"     # Matches analytics_layer's MQTT_TOPIC_SUBSCRIBE
+MQTT_CLIENT_ID = "cv_layer_publisher"
+
+LOG_DIR = os.path.join(BASE_DIR, "logs")
+LOG_FILE_PATH = os.path.join(LOG_DIR, "cv_layer.log")
+LOG_LEVEL = "INFO"
+
+SHOW_PREVIEW_WINDOW = True
+
+SAVE_RECORDINGS = False
+RECORDINGS_DIR = os.path.join(BASE_DIR, "data", "recordings")
+
+
+SERIAL_PORT = "/dev/cu.usbmodemB43A45B4E0302"
+SERIAL_BAUD_RATE = 9600
+SERIAL_TIMEOUT = 1.0
+SERIAL_MAX_RETRIES = 5
+SERIAL_RETRY_DELAY = 2.0
+SERIAL_START_COMMAND = "START_MONITORING"
+SERIAL_STOP_COMMAND = "STOP_MONITORING"
+
+LIGHTING_MIN_BRIGHTNESS = 60
+LIGHTING_MAX_BRIGHTNESS = 220
+
+MOTION_MAX_DISPLACEMENT = 15
+MOTION_CONSECUTIVE_STILL_REQUIRED = 10
+
+VOICE_MODEL_PATH = os.path.join(BASE_DIR, "..", "models", "vosk-model-small-en-us-0.15")
+VOICE_SAMPLE_RATE = 16000
+VOICE_START_PHRASES = ["start monitoring", "start"]
+VOICE_STOP_PHRASES = ["stop monitoring", "stop"]
+VOICE_COMMAND_COOLDOWN = 3.0
